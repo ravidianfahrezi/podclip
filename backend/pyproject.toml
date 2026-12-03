@@ -1,0 +1,28 @@
+[project]
+name = "podclip-backend"
+version = "0.1.0"
+description = "PodClip FastAPI backend for podcast-to-vertical-clip processing"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic>=2.7",
+    "pydantic-settings",
+    "python-dotenv",
+    "yt-dlp",
+    "youtube-transcript-api>=1.0",
+    "google-genai",
+    "faster-whisper",
+    "av<19",
+    "opencv-python-headless>=4.8,<5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

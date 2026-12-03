@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment & local runtime data
+.env
+backend/.env
+data/
+backend/data/
+
+# Frontend / Node
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+*.local
+
+# Media artifacts
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.opus
+*.aac
+
+# OS / Editor
+.DS_Store
+Thumbs.db
