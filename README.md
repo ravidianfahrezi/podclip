@@ -106,14 +106,6 @@ npm run build
 
 ---
 
-## Screenshot
-
-![PodClip Studio](docs/screenshot.png)
-
-*(Add your UI screenshot at `docs/screenshot.png`.)*
-
----
-
 ## Limitations
 
 - **Single local user:** Built without authentication, billing, or multi-tenant job queues; heavy tasks run sequentially in one worker thread to stay safe on 8 GB RAM laptops.
